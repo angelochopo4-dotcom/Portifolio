@@ -1,0 +1,44 @@
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+}
+
+.hero.is-info {
+    background: linear-gradient(135deg, #102a43, #168aad);
+}
+
+section {
+    scroll-margin-top: 20px;
+}
+
+.box {
+    height: 100%;
+}
+
+.card {
+    height: 100%;
+}
+
+.footer {
+    background-color: #102a43;
+    color: white;
+}
+
+.footer strong {
+    color: white;
+}
+
+.navbar-item {
+    transition: 0.3s;
+}
+
+.navbar-item:hover {
+    background-color: #168aad !important;
+}
+
+img {
+    object-fit: cover;
+}
